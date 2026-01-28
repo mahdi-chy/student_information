@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "588379578062",
+    "project_id": "ostad13-firebase",
+    "storage_bucket": "ostad13-firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588379578062:android:dcf5a22a2749ae73383a9f",
+        "android_client_info": {
+          "package_name": "com.example.student_information"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHj20d-sHs4HkQktfU7N8-I71Byw9fJZQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588379578062:android:da4e666f8eaaeed0383a9f",
+        "android_client_info": {
+          "package_name": "com.example.test_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHj20d-sHs4HkQktfU7N8-I71Byw9fJZQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
